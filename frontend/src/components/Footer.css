@@ -1,0 +1,88 @@
+.footer {
+  padding: 60px 0 0 0;
+  margin-top: auto;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  padding-bottom: 40px;
+}
+
+.footer-section h3 {
+  color: var(--white);
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-section h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 3px;
+  background-color: var(--primary);
+}
+
+.footer-logo-img {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.footer-tagline {
+  font-size: 0.9rem;
+  color: var(--gray);
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.footer-desc {
+  color: #aaaaaa;
+  font-size: 0.9rem;
+}
+
+.footer-section ul li {
+  margin-bottom: 12px;
+}
+
+.footer-section ul li a {
+  color: #aaaaaa;
+  transition: var(--transition);
+}
+
+.footer-section ul li a:hover {
+  color: var(--primary);
+  padding-left: 5px;
+}
+
+.footer-section p {
+  color: #aaaaaa;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.admin-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--gray);
+  font-size: 0.8rem;
+  text-decoration: underline;
+}
+
+.admin-link:hover {
+  color: var(--white);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  background-color: #0a0a0a;
+  color: var(--gray);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,145 @@
+.menu-page {
+  min-height: calc(100vh - 80px);
+}
+
+.menu-layout {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.menu-categories {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.category-btn {
+  background: var(--light-gray);
+  border: none;
+  padding: 12px 20px;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: var(--transition);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--dark-gray);
+}
+
+.category-btn:hover {
+  background: #f0e6e8;
+  color: var(--primary);
+  transform: translateX(5px);
+}
+
+.category-btn.active {
+  background: var(--primary);
+  color: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+
+.category-btn .arrow {
+  font-size: 0.8rem;
+  transition: transform 0.3s ease;
+}
+
+.category-btn.active .arrow {
+  transform: rotate(180deg);
+}
+
+.menu-items {
+  flex-grow: 1;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.menu-item-card {
+  background: var(--white);
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+  position: relative;
+}
+
+.menu-item-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.menu-item-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menu-item-card:hover img {
+  transform: scale(1.05);
+}
+
+.menu-item-info {
+  padding: 20px;
+}
+
+.menu-item-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.menu-item-info p {
+  font-size: 0.9rem;
+  color: var(--gray);
+  margin-bottom: 15px;
+  height: 40px;
+  overflow: hidden;
+}
+
+.menu-item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-item-footer .price {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 1.2rem;
+}
+
+.btn-sm {
+  padding: 6px 15px;
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 768px) {
+  .menu-layout {
+    flex-direction: column;
+  }
+  
+  .menu-categories {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  
+  .category-btn {
+    flex: 1 1 calc(50% - 10px);
+    text-align: center;
+    justify-content: center;
+  }
+  .category-btn .arrow {
+    display: none;
+  }
+}
